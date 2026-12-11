@@ -1,0 +1,2 @@
+docker run --name selkies -it -d --rm --shm-size=2g -p 8080:8080 \ 
+ghcr.io/selkies-project/selkies/desktop:main-ubuntu26.04
